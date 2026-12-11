@@ -1,0 +1,22 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/site/index.html",
+      "destination": "/gallery-visit",
+      "permanent": true
+    },
+    {
+      "source": "/site",
+      "destination": "/gallery-visit",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/gallery-visit",
+      "destination": "/gallery-visit/index"
+    }
+  ]
+}

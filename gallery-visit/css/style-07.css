@@ -1,0 +1,22 @@
+
+/* V2.0 localisation only. Original V1.5 styling retained. */
+.language-switch{position:relative;flex:none;color:var(--forest)}
+.language-switch summary{display:flex;align-items:center;justify-content:center;gap:5px;min-height:42px;border:1px solid #a5b1a5;border-radius:100px;padding:0 10px;font:700 12px/1 var(--sans);cursor:pointer;list-style:none;white-space:nowrap;background:var(--paper);transition:background 150ms ease;min-width:66px}
+.language-switch summary::-webkit-details-marker{display:none}.language-switch summary:hover,.language-switch[open] summary{background:#e5e8df}
+.language-switch[open] .lang-chevron{transform:rotate(180deg)}.language-switch summary:focus-visible,.language-switch button:focus-visible{outline:2px solid var(--forest);outline-offset:3px}
+#languageOptions{display:none;position:absolute;right:0;top:calc(100% + 9px);width:190px;border:1px solid #c8cfc4;border-radius:12px;padding:6px;background:var(--paper);box-shadow:0 8px 25px #20372e20;z-index:30}
+.language-switch[open] #languageOptions{display:grid;gap:2px}#languageOptions button{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;width:100%;border:0;border-radius:8px;padding:9px 12px;text-align:left;background:transparent;color:var(--ink);font:500 14px/1.35 var(--sans)}#languageOptions button:hover,#languageOptions button[aria-pressed=true]{background:#e5e8df;color:var(--forest)}#languageOptions button span{visibility:hidden}#languageOptions button[aria-pressed=true] span{visibility:visible}
+.header-inner{gap:clamp(8px,1.2vw,18px)}
+html[lang=zh-Hans-MY]{--serif:'Cormorant Garamond','Noto Serif CJK SC','Songti SC','STSong','SimSun',serif;--sans:'DM Sans','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif}
+html[lang=zh-Hans-MY] .hero-copy h1,html[lang=zh-Hans-MY] h2,html[lang=zh-Hans-MY] .booking-card h3{letter-spacing:0;line-height:1.17;overflow-wrap:anywhere}
+html[lang=zh-Hans-MY] .hero-copy h1{font-size:clamp(43px,5vw,76px)}html[lang=zh-Hans-MY] h2{font-size:clamp(32px,4.4vw,62px)}html[lang=zh-Hans-MY] .booking-card h3{font-size:clamp(27px,3vw,40px)}
+html[lang=ms-MY] .site-nav{gap:clamp(9px,1.5vw,22px)}html[lang=ms-MY] .site-nav a{white-space:nowrap}html[lang=ms-MY] .hero-copy h1{font-size:clamp(48px,5.9vw,86px)}
+html:not([lang=en-MY]) .milestone{min-width:0}html:not([lang=en-MY]) .milestone span{overflow-wrap:anywhere}html:not([lang=en-MY]) .viewer-top>div{min-width:0}html:not([lang=en-MY]) #viewerTitle{overflow-wrap:anywhere}html:not([lang=en-MY]) .viewer-side{overflow-wrap:anywhere}html:not([lang=en-MY]) .selector button{white-space:normal}
+@media(max-width:1050px){.site-nav,.headcta{display:none}.mobile-nav{display:block;flex:none}.mobile-nav .navmenu{display:grid;width:42px;height:42px}.mobile-nav .mobilemenu{position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:14px var(--pad);z-index:25}.language-switch{margin-left:auto}.header-inner{justify-content:flex-start;gap:9px}.language-switch summary{padding:0 8px}.brand{min-width:0}}
+@media(max-width:760px){.header-inner{gap:8px}.brand{gap:6px}.brand img:first-child{width:clamp(72px,24vw,102px)}.brand .loftmark{width:clamp(64px,20vw,88px);padding:5px}.language-switch summary{min-width:62px;padding:0 7px;gap:3px}.language-switch summary svg:first-child{width:16px}.language-switch summary .lang-chevron{width:9px}.mobile-nav .navmenu{width:40px;height:40px}html[lang=zh-Hans-MY] .hero-copy h1{font-size:clamp(38px,9vw,54px)}html[lang=ms-MY] .hero-copy h1{font-size:clamp(44px,10vw,62px)}html[lang=zh-Hans-MY] h2{font-size:clamp(31px,7.8vw,48px)}html:not([lang=en-MY]) .viewer-top{gap:7px}html:not([lang=en-MY]) #viewerInfo{font-size:11px;white-space:normal;max-width:35%}html:not([lang=en-MY]) .viewer-controls .viewer-hint-mobile{font-size:10px}}
+@media(max-width:345px){.header{padding-left:10px;padding-right:10px}.header-inner{gap:6px}.brand{gap:5px}.brand img:first-child{width:76px}.brand .loftmark{width:65px}.language-switch summary{min-width:59px}.lang-chevron{display:none}}
+
+/* Arrival and rescheduling information in the contact step. */
+.booking-card .arrival-note{margin-top:20px;padding-top:12px;border-top:1px solid #d4d9cf;font-size:13px}
+.booking-card .arrival-note summary{cursor:pointer;font-weight:600}
+.booking-card .arrival-note .fine{margin-bottom:0}
