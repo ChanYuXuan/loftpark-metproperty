@@ -1,0 +1,4 @@
+@font-face { font-family: "Baskervville"; font-style: normal; font-weight: 400 700; src: url("fonts/baskervville/normal.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Baskervville"; font-style: italic; font-weight: 400 700; src: url("fonts/baskervville/italic.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 100 1000; src: url("fonts/dmsans/normal.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "DM Sans"; font-style: italic; font-weight: 100 1000; src: url("fonts/dmsans/italic.ttf") format("truetype"); font-display: swap; }
