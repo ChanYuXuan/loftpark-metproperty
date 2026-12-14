@@ -266,3 +266,17 @@ html[lang] .voucher h2 > span {margin-inline-start:.22em}
   html[lang] .stages svg {width:16px;height:16px}
   html[lang] .stages b {font-size:1rem;line-height:1.2}
 }
+
+.bumi-copy h2 {font-family:"DM Sans",Arial,sans-serif;font-weight:700;letter-spacing:normal}
+dialog#match[open] {display:flex;flex-direction:column;overflow:hidden;padding:0}
+.match-bar {flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;border-bottom:1px solid #dce4da}
+#match .match-bar h2 {margin:0;padding:0;font-size:clamp(1.2rem,3vw,1.65rem)}
+#match .match-bar .dismiss {display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:none;width:auto;min-height:44px;padding:0 12px;border-radius:8px;font:600 1rem/1 Arial,sans-serif}
+.match-body {padding:16px 18px;overflow:auto;min-height:0;overscroll-behavior:contain}
+#availability:not([hidden]) {display:table;color:#6d3c12;background:#fff1cc;border-radius:5px;padding:5px 10px;font-weight:700}
+.plan .big-price[hidden] {display:none}
+
+.plan .big-price:not([hidden]) {display:block;margin:8px 0}
+#match .match-bar .dismiss {width:44px;padding:0;font-size:1.5rem}
+html[lang="ms-MY"] .match-bar #matchTitle {white-space:nowrap}
+.match-card .match-price {display:block;margin-top:6px}

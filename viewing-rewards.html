@@ -2,12 +2,17 @@
 
 <html lang="en">
   <head>
-    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PMQQ5MQM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
     <title>Loftpark Residence | MetProperty V6.3</title>
-    <link href="/viewing-rewards-assets/fonts/fonts.css" rel="stylesheet" />
-    <link href="/viewing-rewards-assets/css/styles.css" rel="stylesheet" />
+    <link href="viewing-rewards-assets/fonts/fonts.css" rel="stylesheet" />
+    <link href="viewing-rewards-assets/css/styles.css" rel="stylesheet" />
   </head>
   <body>
     <div class="mobile-actions">
@@ -22,8 +27,8 @@
       <img
         alt="MetProperty"
         class="brand-logo"
-        src="/viewing-rewards-assets/images/metproperty-logo.webp"
-      /><small data-edit="">Showroom viewing</small>
+        src="viewing-rewards-assets/images/metproperty-logo.webp"
+      /><small data-edit="">Showroom viewing   ·   Private preview</small>
     </header>
     <main>
       <section class="hero">
@@ -36,10 +41,10 @@
           </div>
           <h3 data-edit="">A new home near DPULZE.</h3>
           <p data-edit="">
-            Loftpark Residence brings a new dimension to freehold living in
-            Cyberjaya. With flexible dual-key layouts, doorstep retail
-            convenience, landscaped gardens and rooftop lifestyle facilities, it
-            is designed for both everyday living and long-term investment.
+            Just 400 metres from DPULZE Shopping Centre, Loftpark Residence
+            brings freehold homes, flexible layouts, rooftop leisure and
+            integrated retail together in one address. Experience a more
+            connected way of living in Cyberjaya.
           </p>
           <div class="price">
             <span class="price-label" data-edit=""
@@ -252,7 +257,7 @@
               >
                 <img
                   alt="RM20 viewing reward voucher"
-                  src="/viewing-rewards-assets/images/voucher-rm20.webp"
+                  src="viewing-rewards-assets/images/voucher-rm20.webp"
                 />
               </figure>
               <figure
@@ -262,7 +267,7 @@
               >
                 <img
                   alt="RM100 booking reward voucher"
-                  src="/viewing-rewards-assets/images/voucher-rm100.webp"
+                  src="viewing-rewards-assets/images/voucher-rm100.webp"
                 />
               </figure>
               <figure
@@ -272,7 +277,7 @@
               >
                 <img
                   alt="RM880 Sales and Purchase Agreement reward voucher"
-                  src="/viewing-rewards-assets/images/voucher-rm880.webp"
+                  src="viewing-rewards-assets/images/voucher-rm880.webp"
                 />
               </figure>
             </div>
@@ -443,22 +448,14 @@
             </p>
             <button class="wide" type="submit">Request my viewing</button>
             <p class="form-note">
-              WhatsApp will open with your viewing details. Tap Send to complete
-              your request.
+              Opens WhatsApp with your viewing request. Review and send the
+              message to request confirmation.
             </p>
           </form>
           <div class="hide" id="done">
-            <h3>Viewing request received</h3>
+            <h3>Viewing request received — demo</h3>
             <p>
-              Viewing request has been submitted, confirmation will be sent via
-              Whatsapp.
-            </p>
-            <p class="form-note">
-              Please send the pre-filled message in WhatsApp to complete your
-              request.
-              <a id="viewing-wa-link" target="_blank" rel="noopener noreferrer"
-                >Open WhatsApp again</a
-              >
+              This is a demo. No booking or personal information has been sent.
             </p>
             <button onclick="show(1)">Start again</button>
           </div>
@@ -619,11 +616,15 @@
       </section>
       <footer class="foot">
         MetProperty · Loftpark Residence
-        <span>Campaign terms and privacy notice pending approval</span>
+        <span
+          >Prototype only · Campaign terms and privacy notice pending
+          approval</span
+        >
       </footer>
       <p class="notice">
-        Indicative prices and rewards require confirmation · Viewing requests
-        are arranged via WhatsApp
+        V6.3 · Responsive edition · Private design preview · Indicative prices
+        and rewards require confirmation · WhatsApp request only; no live
+        booking
       </p>
     </main>
     <dialog aria-labelledby="voucher-title" id="voucher">
@@ -793,7 +794,7 @@
     </dialog>
     <dialog aria-labelledby="wa-title" id="whatsapp">
       <div class="chathead">
-        <strong id="wa-title">WhatsApp Enquiry</strong
+        <strong id="wa-title">WhatsApp Demo Enquiry</strong
         ><button
           aria-label="Close enquiry"
           onclick="this.closest('dialog').close()"
@@ -806,16 +807,19 @@
           Hi MetProperty! I’m interested in Loftpark Residence. Could you share
           the project brochure, available layouts and latest pricing?
         </div>
-        <p class="muted">Preview of your message.</p>
+        <p class="muted">Preview of the message a visitor could send.</p>
         <div class="bubble hide" id="wa-response" role="status">
-          Thanks for your interest! Please send your message in WhatsApp.
+          Thanks for your interest! This is a simulated enquiry. No message has
+          been sent.
         </div>
       </div>
       <div class="chatfoot">
         <button class="wide" onclick="openWhatsApp()">Open WhatsApp</button>
-        <p class="muted">Tap Send in WhatsApp to submit your enquiry.</p>
+        <p class="muted">
+          Choose a recipient in WhatsApp. No message is sent automatically.
+        </p>
       </div>
     </dialog>
-    <script src="/viewing-rewards-assets/js/app.js"></script>
+    <script src="viewing-rewards-assets/js/app.js"></script>
   </body>
 </html>

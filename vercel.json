@@ -3,6 +3,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/cyberjaya.html",
+      "destination": "/cyberjaya",
+      "permanent": true
+    },
+    {
+      "source": "/cyberjaya/ms.html",
+      "destination": "/cyberjaya/ms",
+      "permanent": true
+    },
+    {
       "source": "/site/index.html",
       "destination": "/gallery-visit",
       "permanent": true

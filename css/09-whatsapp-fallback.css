@@ -1,0 +1,7 @@
+
+.booking-fallback[hidden]{display:none!important}
+.booking-fallback{margin-top:16px;border-top:1px solid #c9d0c4;padding-top:12px}
+.booking-fallback summary{font-size:13px;color:var(--forest);font-weight:700;cursor:pointer;min-height:44px;line-height:1.5;padding:10px 0}
+.booking-fallback textarea{display:block;box-sizing:border-box;width:100%;max-width:100%;min-width:0;min-height:170px;resize:vertical;padding:12px;border:1px solid #aebcaf;border-radius:8px;background:white;color:var(--ink);font:inherit;font-size:16px;line-height:1.5}
+.booking-fallback .btn.full{margin-top:12px}
+.booking-fallback #copyStatus:empty{display:none}
